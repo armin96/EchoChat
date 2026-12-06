@@ -1,0 +1,21 @@
+services:
+  mongo:
+    image: mongo:7
+    volumes:
+      - echochat_mongo:/data/db
+    restart: unless-stopped
+
+  echochat:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      - MONGODB_URI=mongodb://mongo:27017/echochat
+      - JWT_SECRET=${JWT_SECRET:-change-me-in-production}
+    depends_on:
+      - mongo
+    restart: unless-stopped
+
+volumes:
+  echochat_mongo:
