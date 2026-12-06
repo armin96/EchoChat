@@ -2,11 +2,11 @@
   "rewrites": [
     {
       "source": "/socket.io/(.*)",
-      "destination": "https://echochat-1-pa5a.onrender.com/socket.io/$1"
+      "destination": "https://echochat.sparkhubs.ir/socket.io/$1"
     },
     {
       "source": "/api/(.*)",
-      "destination": "https://echochat-1-pa5a.onrender.com/$1"
+      "destination": "https://echochat.sparkhubs.ir/$1"
     },
     {
       "source": "/(.*)",

@@ -10,10 +10,10 @@
 
 <div align="center">
 
-### 🌐 [Click Here to Open Live Demo (echo-chat-navy.vercel.app)](https://echo-chat-navy.vercel.app/)
+### 🌐 [Click Here to Open Live Demo (echochat.sparkhubs.ir)](https://echochat.sparkhubs.ir/)
 
-[![Live Demo](https://img.shields.io/badge/🚀_LAUNCH_LIVE_DEMO-echo--chat--navy.vercel.app-4f46e5?style=for-the-badge&logo=vercel&logoColor=white)](https://echo-chat-navy.vercel.app/)
-[![Backend Status](https://img.shields.io/badge/Backend_API-Online_(Render)-339933?style=for-the-badge&logo=render&logoColor=white)](https://echochat-1-pa5a.onrender.com/)
+[![Live Demo](https://img.shields.io/badge/🚀_LAUNCH_LIVE_DEMO-echochat.sparkhubs.ir-4f46e5?style=for-the-badge)](https://echochat.sparkhubs.ir/)
+[![Backend Status](https://img.shields.io/badge/Backend_API-Online_(Docker)-339933?style=for-the-badge&logo=docker&logoColor=white)](https://echochat.sparkhubs.ir/health)
 
 #### ⚡ Instant Test Accounts (Pre-filled for Recruiters):
 | Account | Username | Password | Details |
